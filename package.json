@@ -1,0 +1,12 @@
+{
+  "name": "json-buddy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A free, private JSON formatter, validator and minifier.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["json", "formatter", "validator", "developer-tools"],
+  "license": "MIT"
+}

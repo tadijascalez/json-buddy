@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JSON Buddy is a free, private JSON formatter, validator and minifier that runs in your browser.">
+  <meta name="theme-color" content="#10131a">
+  <title>JSON Buddy — Format. Validate. Done.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="JSON Buddy home"><span class="brand-mark">{ }</span><span>JSON Buddy</span></a>
+    <nav><a href="#tool">JSON tool</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="status-dot"></span> FREE · PRIVATE · NO SIGN-UP</div>
+      <h1>JSON, without<br><span>the headache.</span></h1>
+      <p>Format messy JSON, catch errors and minify data in seconds. Everything runs locally in your browser.</p>
+    </section>
+
+    <section class="workspace" id="tool" aria-label="JSON editor">
+      <div class="workspace-head">
+        <div><span class="live-dot"></span><strong>JSON WORKSPACE</strong></div>
+        <span class="privacy"> <span aria-hidden="true">⌑</span> Your data stays on this device</span>
+      </div>
+      <div class="editors">
+        <div class="pane">
+          <div class="pane-head"><label for="json-input">INPUT</label><button class="text-button" id="load-sample">Load sample</button></div>
+          <textarea id="json-input" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Paste JSON here" placeholder='Paste your JSON here...
+
+{"name":"JSON Buddy","easy":true}'></textarea>
+          <div class="pane-foot"><span id="input-count">0 characters</span><button class="text-button" id="clear">Clear</button></div>
+        </div>
+        <div class="pane output-pane">
+          <div class="pane-head"><label for="json-output">OUTPUT</label><span id="result-state" class="state neutral">WAITING FOR INPUT</span></div>
+          <textarea id="json-output" spellcheck="false" readonly aria-label="Formatted JSON output" placeholder="Your formatted JSON will appear here..."></textarea>
+          <div class="pane-foot"><span id="output-count">0 characters</span><button class="text-button" id="copy" disabled>Copy output</button></div>
+        </div>
+      </div>
+      <div class="actions">
+        <div class="action-group">
+          <button class="button primary" id="format">Format JSON <span>↵</span></button>
+          <button class="button secondary" id="minify">Minify</button>
+          <button class="button secondary" id="validate">Validate</button>
+        </div>
+        <div class="action-group">
+          <label class="indent-control" for="indent">Indent
+            <select id="indent"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option></select>
+          </label>
+          <button class="button secondary" id="download" disabled>↓ Download</button>
+        </div>
+      </div>
+      <div id="message" class="message" role="status" aria-live="polite">Paste JSON above, then choose an action.</div>
+    </section>
+
+    <section class="features">
+      <article><span class="feature-icon">⌘</span><h2>Instant formatting</h2><p>Turn hard-to-read JSON into clean, indented data.</p></article>
+      <article><span class="feature-icon">✓</span><h2>Catch errors</h2><p>Validate your JSON and get a useful error message.</p></article>
+      <article><span class="feature-icon">◈</span><h2>Private by design</h2><p>No accounts, uploads, tracking scripts or API calls.</p></article>
+    </section>
+  </main>
+  <footer><span>JSON Buddy</span><span>Free and open source · Made for developers</span></footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
